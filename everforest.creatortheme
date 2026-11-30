@@ -1,7 +1,8 @@
 [General]
 ThemeName=Everforest
 PreferredStyles=Fusion
-DefaultTextEditorColorScheme=catppuccin-latte.xml
+Includes=everforest.figmatokens
+DefaultTextEditorColorScheme=everforest.xml
 
 [Palette]
 shadowBackground=ff3A464C  ; bg_dim
